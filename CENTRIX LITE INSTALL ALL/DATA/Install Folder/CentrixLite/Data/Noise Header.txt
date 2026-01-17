@@ -1,0 +1,8 @@
+THE FOLLOWING DATA HAS BEEN CALCULATED FROM FAN LAWS.
+
+These calculations provide the best estimate for predicting average sound levels but due to environmental and operating factors we cannot guarantee a final installation noise level.
+
+Break out noise is through the fan casing only and does not include any noise transmitted through the ducting or flexible connections.
+
+Noise measurements taken at 1.0 metre can be up to 10dBA higher due to near field, directivity and reflection effects.
+
